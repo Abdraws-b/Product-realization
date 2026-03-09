@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Coffee | Premium Brews & Shakes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* --- Base Styles --- */
+        :root {
+            --primary-tan: #c49b76;
+            --dark-bean: #1b1412;
+            --card-bg: #2a2221;
+            --text-light: #f4ece2;
+        }
+
+        body { 
+            margin: 0; 
+            font-family: 'Poppins', sans-serif; 
+            background-color: var(--dark-bean); 
+            color: var(--text-light); 
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        img { max-width: 100%; display: block; }
+        
+        /* --- Navigation --- */
+        header { 
+            padding: 20px 0; 
+            background: rgba(27, 20, 18, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-flex { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--primary-tan); text-decoration: none; border: 2px solid var(--primary-tan); padding: 5px 15px; }
+        
+        nav ul { list-style: none; display: flex; gap: 25px; margin: 0; }
+        nav a { text-decoration: none; color: var(--text-light); font-size: 14px; transition: 0.3s; }
+        nav a:hover { color: var(--primary-tan); }
+
+        /* --- Hero Section --- */
+        .hero { 
+            height: 70vh; 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero-content h1 { font-family: 'Playfair Display', serif; font-size: 4rem; margin: 0; letter-spacing: 5px; }
+        .hero-content p { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; }
+        .btn-main { 
+            display: inline-block;
+            padding: 12px 35px;
+            border: 1px solid var(--text-light);
+            color: var(--text-light);
+            text-decoration: none;
+            border-radius: 50px;
+            transition: 0.4s;
+        }
+        .btn-main:hover { background: var(--text-light); color: var(--dark-bean); }
+
+        /* --- Grid Layouts --- */
+        section { padding: 80px 0; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 10px; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+
+        /* Category Cards */
+        .cat-card { position: relative; border-radius: 15px; overflow: hidden; height: 300px; }
+        .cat-card img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .cat-card:hover img { transform: scale(1.1); }
+        .cat-overlay { 
+            position: absolute; bottom: 0; width: 100%; padding: 20px; 
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            text-align: center; font-weight: 600;
+        }
+
+        /* Product Cards */
+        .prod-card { background: var(--card-bg); border-radius: 15px; overflow: hidden; position: relative; }
+        .prod-img { height: 250px; width: 100%; object-fit: cover; }
+        .prod-info { padding: 20px; text-align: center; }
+        .badge { position: absolute; top: 15px; left: 15px; background: rgba(255,255,255,0.9); color: #333; padding: 3px 10px; border-radius: 5px; font-size: 12px; font-weight: bold; }
+        .price-tag { display: block; margin: 10px 0; color: var(--primary-tan); font-weight: 600; }
+        .btn-buy { background: var(--text-light); color: var(--dark-bean); padding: 8px 20px; border-radius: 5px; text-decoration: none; font-size: 14px; font-weight: 600; }
+
+        /* --- Footer --- */
+        footer { background: #110d0c; padding: 60px 0; border-top: 1px solid #333; font-size: 14px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; }
+        footer h4 { color: white; margin-bottom: 20px; text-transform: uppercase; }
+        footer ul { list-style: none; padding: 0; }
+        footer li { margin-bottom: 10px; color: #888; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-flex">
+            <a href="#" class="logo">BLACK COFFEE</a>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p>Freshly Roasted</p>
+            <h1>COFFEE</h1>
+            <a href="#" class="btn-main">Shop Now</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <section>
+            <div class="section-title">
+                <h2>Top Categories</h2>
+                <p>Explore the most popular drinks this week</p>
+            </div>
+            <div class="grid">
+                <div class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&q=80&w=400" alt="Espresso">
+                    <div class="cat-overlay">Hot Chocolate</div>
+                </div>
+                <div class="cat-card">
+                    <img src="https://images.pexels.com/photos/4737762/pexels-photo-4737762.jpeg" alt="Espresso">
+                    <div class="cat-overlay">Espresso Coffee</div>
+                </div>
+                <div class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&q=80&w=400" alt="Mocha">
+                    <div class="cat-overlay">Mocha Coffee</div>
+                </div>
+                <div class="cat-card">
+                    <img src="https://images.pexels.com/photos/302900/pexels-photo-302900.jpeg" alt="Latte">
+                    <div class="cat-overlay">Latte Coffee</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">
+                <h2>Top Milk Shakes</h2>
+                <p>Decadent treats delivered to you</p>
+            </div>
+            <div class="grid">
+                <div class="prod-card">
+                    <span class="badge">👍 30</span>
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&q=80&w=400" class="prod-img">
+                    <div class="prod-info">
+                        <h3>Biscoff Shake</h3>
+                        <span class="price-tag">200 Af</span>
+                        <a href="#" class="btn-buy">Buy Now</a>
+                    </div>
+                </div>
+                <div class="prod-card">
+                    <span class="badge">👍 50</span>
+                    <img src="https://images.pexels.com/photos/2424832/pexels-photo-2424832.jpeg" class="prod-img">
+                    <div class="prod-info">
+                        <h3>Salted Stawberry</h3>
+                        <span class="price-tag">200 Af</span>
+                        <a href="#" class="btn-buy">Buy Now</a>
+                    </div>
+                </div>
+                <div class="prod-card">
+                    <span class="badge">👍 100</span>
+                    <img src="https://images.pexels.com/photos/5946658/pexels-photo-5946658.jpeg" class="prod-img">
+                    <div class="prod-info">
+                        <h3>Decadent Chocolate</h3>
+                        <span class="price-tag">200 Af</span>
+                        <a href="#" class="btn-buy">Buy Now</a>
+                    </div>
+                </div>
+                <div class="prod-card">
+                    <span class="badge">👍 40</span>
+                    <img src="https://images.pexels.com/photos/9343036/pexels-photo-9343036.jpeg" class="prod-img">
+                    <div class="prod-info">
+                        <h3>Classic Shake</h3>
+                        <span class="price-tag">200 Af</span>
+                        <a href="#" class="btn-buy">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h4>Products</h4>
+                <ul>
+                    <li>Mocha Coffee</li>
+                    <li>Espresso Coffee</li>
+                    <li>Lata Coffee</li>
+                    <li>Milk Shakes</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Company Info</h4>
+                <ul>
+                    <li>About Us</li>
+                    <li>Contact Us</li>
+                    <li>Support</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <p>Instagram | Facebook | YouTube</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
